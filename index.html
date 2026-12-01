@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Disease Detection System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">🌿</div>
+      <div class="header-text">
+        <h1>Plant Disease Detection System</h1>
+        <p>AI-powered leaf disease diagnosis using MobileNetV2</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main">
+
+    <!-- Upload Section -->
+    <section class="card upload-card">
+      <h2 class="section-title">Upload Leaf Image</h2>
+
+      <div id="drop-zone" class="drop-zone">
+        <input type="file" id="file-input" accept="image/*" hidden />
+
+        <div id="drop-text" class="drop-text">
+          <div class="upload-icon">📷</div>
+          <h3>Drag &amp; drop your leaf image here</h3>
+          <p>or <span class="link">click to browse</span></p>
+          <small>Supported: JPG, PNG • Max 10 MB</small>
+        </div>
+
+        <img id="preview" class="preview" alt="Leaf preview" hidden />
+      </div>
+
+      <div class="actions">
+        <button id="predict-btn" class="btn btn-primary" disabled>
+          🔍 Analyze Leaf
+        </button>
+        <button id="reset-btn" class="btn btn-ghost" hidden>
+          ↺ Try Another Image
+        </button>
+      </div>
+    </section>
+
+    <!-- Result Section -->
+    <section id="result-card" class="card result-card" hidden>
+
+      <!-- Loading state -->
+      <div id="loader" class="loader" hidden>
+        <div class="spinner"></div>
+        <p>Analyzing image, please wait…</p>
+      </div>
+
+      <!-- Result content -->
+      <div id="result-content" hidden>
+
+        <!-- Status banner -->
+        <div id="status-banner" class="status-banner"></div>
+
+        <div class="result-grid">
+
+          <!-- Result image -->
+          <div class="result-image-wrap">
+            <h3 class="subsection-title">Uploaded Image</h3>
+            <img id="result-preview" class="result-image" alt="Analyzed leaf" />
+          </div>
+
+          <!-- Prediction details -->
+          <div class="result-details">
+            <h3 class="subsection-title">Diagnosis</h3>
+
+            <div class="prediction-box">
+              <p class="prediction-label">Detected Condition</p>
+              <h2 id="prediction-title" class="prediction-title">—</h2>
+            </div>
+
+            <div class="confidence-section">
+              <div class="confidence-header">
+                <span>Confidence</span>
+                <strong id="confidence-value">0%</strong>
+              </div>
+              <div class="confidence-bar-wrap">
+                <div id="confidence-bar" class="confidence-bar"></div>
+              </div>
+            </div>
+
+            <div class="treatment-box">
+              <h4>💊 Recommended Action</h4>
+              <p id="treatment-text">—</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Top 3 predictions -->
+        <div class="top3-section">
+          <h3 class="subsection-title">Top 3 Predictions</h3>
+          <ul id="top3-list" class="top3-list"></ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Error state -->
+    <section id="error-card" class="card error-card" hidden>
+      <div class="error-content">
+        <div class="error-icon">⚠️</div>
+        <h3>Something went wrong</h3>
+        <p id="error-message">Please try again.</p>
+        <button id="error-retry-btn" class="btn btn-primary">Retry</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+  <p>© 2026 Plant Disease Detection System</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

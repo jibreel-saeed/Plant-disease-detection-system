@@ -1,0 +1,29 @@
+# Python temporary files
+pycache/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Large training datasets
+PlantVillage/
+dataset/
+datasets/
+# Unused model versions
+/Backend/models/final_compatible.h5
+/Backend/models/plant_disease_model.h5
+/Backend/models/plant_disease_model_fixed.h5
