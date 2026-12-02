@@ -1,4 +1,4 @@
- const API_URL = "http://127.0.0.1:7860/api/predict";
+ const API_URL = "https://plant-disease-detection-system-ygd5.onrender.com/api/predict";
 const USE_MOCK = false;
 
 const dropZone = document.getElementById("drop-zone");
