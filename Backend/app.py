@@ -2,7 +2,7 @@ import os
 import io
 import json
 import numpy as np
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
 from PIL import Image
 import tensorflow as tf
@@ -123,8 +123,26 @@ def predict():
         "treatment": TREATMENTS.get(predicted_class, "Consult your local agricultural extension officer.")
     })
 
+# ---------- FRONTEND ROUTES ----------
+
+PROJECT_ROOT = os.path.dirname(BASE_DIR)
+
+@app.route("/")
+def home():
+    return send_from_directory(PROJECT_ROOT, "index.html")
+
+@app.route("/style.css")
+def style():
+    return send_from_directory(PROJECT_ROOT, "style.css")
+
+@app.route("/script.js")
+def script():
+    return send_from_directory(PROJECT_ROOT, "script.js")
+
+
+# ---------- RUN APPLICATION ----------
+
 if __name__ == "__main__":
-    import os
     port = int(os.environ.get("PORT", 7860))
     print(f"Starting Plant Disease Detection API on port {port}...")
-    app.run(host="0.0.0.0", port=port, debug=False)
+    app.run(host="0.0.0.0", port=port, debug=False
