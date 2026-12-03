@@ -1,79 +1,101 @@
 # Plant Disease Detection System Using Deep Learning
 
-## 1. Project Overview
+## Project Overview
 
-The Plant Disease Detection System is a deep learning-based application developed to identify plant diseases through the analysis of leaf images.
+The Plant Disease Detection System is a deep learning-based web application designed to identify plant diseases from leaf images.
 
-The system uses a trained MobileNetV2 model and image classification techniques to predict plant disease categories from uploaded images.
+The system uses a MobileNetV2 convolutional neural network (CNN) with transfer learning to classify uploaded leaf images into 15 disease and healthy-plant categories.
 
-## 2. Project Objectives
+## Live Application
 
-- Develop a deep learning model for plant disease classification.
-- Apply image preprocessing techniques to prepare leaf images.
-- Use transfer learning with MobileNetV2.
-- Build a web-based interface for image submission and prediction.
-- Display the predicted disease classification to users.
+**Try the application:** https://jibreelsaeed.github.io/plant-disease-detection-system/
 
-## 3. Technologies Used
+## Key Features
+
+- Upload plant leaf images.
+- Automatically classify uploaded images.
+- Identify 15 plant disease and healthy categories.
+- Display prediction results.
+- Web-based user interface.
+
+## Technologies Used
 
 - Python
-- TensorFlow
-- Keras
+- TensorFlow and Keras
 - MobileNetV2
 - Flask
 - HTML
 - CSS
 - JavaScript
 - Google Colab
+- Git and GitHub
+- Render
+- GitHub Pages
 
-## 4. Model Information
+## Model Information
 
-- Model architecture: MobileNetV2
-- Number of classes: 15
-- Plant categories: Pepper, Potato and Tomato
-- Validation accuracy: 96.46%
+| Parameter | Value |
+|---|---|
+| Model | MobileNetV2 |
+| Image Size | 224 × 224 |
+| Number of Classes | 15 |
+| Dataset Images | 16,516 |
+| Validation Accuracy | 96.46% |
 
-## 5. Main Features
+## Dataset
 
-- Upload plant leaf images.
-- Process images for model prediction.
-- Identify disease categories using deep learning.
-- Display prediction results through a web interface.
+The project uses the PlantVillage dataset for training and validation.
 
-## 6. Project Structure
+- Training images: 13,213
+- Validation images: 3,303
 
+## Project Structure
+
+```text
 Plant-Disease-Detection/
 │
 ├── Backend/
 │   ├── app.py
 │   ├── models/
-│   ├── README.md
+│   ├── class_names.json
 │   └── requirements.txt
 │
 ├── index.html
 ├── style.css
 ├── script.js
-├── server.py
-├── start.bat
-└── README.md
-## 7. Installation and Setup
+├── README.md
+└── start.bat
+```
 
-1. Clone the repository.
-2. Open the project folder.
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/jibreelsaeed/plant-disease-detection-system.git
+```
+
+2. Navigate into the project folder.
+
 3. Install the required dependencies:
 
-   pip install -r Backend/requirements.txt
+```bash
+pip install -r Backend/requirements.txt
+```
 
-4. Start the backend application using the appropriate startup command.
+4. Run the Flask application using the appropriate project startup configuration.
 
-## 8. Academic Information
+## Deployment
 
-Project Title: Plant Disease Detection System Using Deep Learning.
+- Frontend: GitHub Pages
+- Backend: Render
 
-Project Type: Undergraduate Final-Year Project.
+## Author
 
-Field: Computer Science.
+**Jibreel Saeed Adam**
 
----
+Computer Science Project
 
-Developed as an academic project to explore the application of deep learning and artificial intelligence in agricultural disease detection.
+## Disclaimer
+
+This system is an academic project and should be used as an assistive tool. Predictions should be verified before making agricultural treatment decisions.
