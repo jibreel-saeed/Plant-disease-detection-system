@@ -8,10 +8,10 @@ The system uses a MobileNetV2 convolutional neural network (CNN) with transfer l
 ## Application Screenshots
 
 ### Homepage
-![Application Homepage](home%20page.png)
+![Application Homepage](./home%20page.png)
 
 ### Prediction Result
-![Plant Disease Prediction](tomato%20healthy.png)
+![Plant Disease Prediction](https://raw.githubusercontent.com/jibreel-saeed/Plant-disease-detection-system/main/tomato%20healthy.png)
 ## Live Application
 
 **Try the application:** https://jibreel-saeed.github.io/Plant-disease-detection-system/
