@@ -8,7 +8,7 @@ The system uses a MobileNetV2 convolutional neural network (CNN) with transfer l
 
 ## Live Application
 
-**Try the application:** https://jibreelsaeed.github.io/plant-disease-detection-system/
+**Try the application:** https://jibreel-saeed.github.io/Plant-disease-detection-system/
 
 ## Key Features
 
